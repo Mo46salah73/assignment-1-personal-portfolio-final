@@ -1,0 +1,155 @@
+.header{
+    background-color: teal;
+    text-align: center;
+    border-radius: 10px;
+    margin: 5px;
+    padding: 0.5%;
+}
+
+.list{
+    display: inline-block;
+    background-color: #fbf5ea;
+    border-radius: 30px;
+    margin: 5px;
+    padding: 0.5%;
+}
+
+.aboutme{
+    margin: 5px;
+    padding: 1%;
+    border-radius: 10px;
+    background-color: #fbf5ea ;
+    box-sizing: border-box;
+}
+
+.titl{
+    border-radius: 10px;
+    border-bottom: solid 2px;
+    border-color: #99c9c2 ;
+    margin: 5px;
+    padding: 0.5%;
+}
+
+.abo img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+.abo{
+    display: inline-block;
+}
+
+.btn{
+    display: inline-block;
+    background-color: teal;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.myskills{
+    background-color: #fbf5ea;
+    border-radius: 10px;
+    margin: 5px;
+    padding: 0.6%;
+    box-sizing: border-box;
+
+}
+
+.list2{
+    background-color: #ffffff;
+    border-radius: 20px;
+    display: inline-block;
+    padding: 0.5%;
+    margin: 5px;
+}
+
+.exp{
+    background-color: #fbf5ea;
+    border-radius: 10px;
+    margin: 5px;
+    padding: 1%;
+    
+}
+
+.alltwo{
+    border-left: solid;
+    border-color: teal;
+    border-radius: 10px;
+    padding: 0.5%;
+    margin: 5px; 
+     
+}
+
+.ty{
+    display: inline-block;
+    box-sizing: border-box;
+}
+
+.con{
+    background-color: teal;
+    border-radius: 10px;
+    margin: 5px;
+    padding: 0.5%;
+}
+
+.list3{
+    background-color: #fbf5ea;
+    text-align: center;
+    display: inline-block;
+    border-radius: 20px;
+    padding: 0.5%;
+    margin: 5px;
+}
+
+.final{
+    background-color: #0a1a19;
+    text-align: center;
+    border-radius: 10px;
+    padding: 0.5%;
+    margin: 5px;
+}
+
+span{
+    color: bisque;
+}
+
+#pp{
+    color: #fbf5ea;
+}
+
+a{
+    color: teal;
+    text-decoration: none;
+}
+
+h1{
+    color: #fbf5ea;
+}
+
+h2{
+    color: teal;
+}
+
+#hh{
+    color: #fbf5ea;
+}
+
+h3{
+    color: teal;
+}
+
+h5{
+    color: rgb(0, 164, 164);
+}
+
+#sp{
+    color: teal;
+}
+
+.first{
+    background-color: bisque;
+    padding: 18.6%;
+}
